@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎮 Поиск видеоигр</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 Поиск видеоигр</h1>
+        
+        <div class="search-section">
+            <input type="text" id="searchInput" placeholder="Введите название игры...">
+            <button onclick="searchGames()">🔍 Поиск</button>
+        </div>
+
+        <div class="filters">
+            <select id="genreFilter">
+                <option value="">Все жанры</option>
+                <option value="action">🎯 Экшен</option>
+                <option value="sim">🏗️ Симуляторы</option>
+                <option value="sports">⚽ Спортивные</option>
+            </select>
+            
+            <select id="priceFilter">
+                <option value="">Любая цена</option>
+                <option value="budget">💰 До 50$</option>
+                <option value="medium">💵 50$ - 100$</option>
+                <option value="premium">💎 От 100$</option>
+            </select>
+            
+            <select id="ratingFilter">
+                <option value="">Любой рейтинг</option>
+                <option value="excellent">⭐ 85+ (Отлично)</option>
+                <option value="good">👍 70-84 (Хорошо)</option>
+                <option value="average">✅ 60-69 (Нормально)</option>
+            </select>
+            
+            <button onclick="applyFilters()">Применить фильтры</button>
+        </div>
+
+        <div id="results" class="results"></div>
+    </div>
+
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
